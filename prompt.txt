@@ -1,0 +1,1 @@
+Standing rule from the user: work all free make.fun bounties autonomously, skip paid ones, report only results. Scout found this bounty; build a fresh original entry, test it, commit locally.
